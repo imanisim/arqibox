@@ -1,0 +1,59 @@
+{
+  "services": [
+    {
+      "title": "CAD drafting & conversion",
+      "description": "PDF-to-CAD, drawing production and redline support.",
+      "icon": "draft",
+      "image": "",
+      "alt": "",
+      "service": "CAD drafting / redlines"
+    },
+    {
+      "title": "Revit & BIM",
+      "description": "Model and drawing-set production support.",
+      "icon": "bim",
+      "image": "",
+      "alt": "",
+      "service": "Revit / BIM support"
+    },
+    {
+      "title": "GIS & mapping",
+      "description": "Digital maps and spatial graphics using approved datasets.",
+      "icon": "map",
+      "image": "",
+      "alt": "",
+      "service": "GIS / mapping"
+    },
+    {
+      "title": "Graphic design",
+      "description": "Reports, presentations, diagrams and visual communication.",
+      "icon": "graphic",
+      "image": "",
+      "alt": "",
+      "service": "Graphic design / technical documents"
+    },
+    {
+      "title": "Technical documentation",
+      "description": "Drawing organization, digitization and document formatting.",
+      "icon": "document",
+      "image": "",
+      "alt": "",
+      "service": "Other technical production"
+    },
+    {
+      "title": "Project coordination",
+      "description": "Defined workstreams, schedule tracking and quality review.",
+      "icon": "team",
+      "image": "",
+      "alt": "",
+      "service": "Other technical production"
+    }
+  ],
+  "featuredWorks": [],
+  "illustration": {
+    "title": "Technical design production",
+    "caption": "Illustrative image — not a completed client project",
+    "image": "@illustration",
+    "alt": "Illustration of generic architectural construction drawings and drafting tools on a worktable"
+  }
+}
