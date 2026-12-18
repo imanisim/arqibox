@@ -53,6 +53,7 @@
 .next-panel p{font-size:12px;color:#486482;line-height:1.6;margin:16px 0 0;padding-top:15px;border-top:1px solid #c9daed}
 .client-footer{border-top:1px solid #d6e4f6;padding:25px clamp(20px,5vw,68px);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#657996;font-size:12px}
 .client-footer a{text-decoration:underline;text-underline-offset:3px}
+#copy-inquiry[hidden]{display:none!important}
 #inquiry-feedback{margin:0;font-size:13px;color:#345d95;line-height:1.6;white-space:pre-wrap}
 @media(max-width:780px){.client-header{gap:15px;align-items:flex-start;flex-wrap:wrap;min-height:auto}.client-nav{gap:15px}.client-main{width:calc(100% - 36px);padding:38px 0 44px}.client-grid{grid-template-columns:1fr}.client-intro{margin-bottom:24px}.client-support{gap:15px}}
 @media(max-width:480px){.inquiry-form{grid-template-columns:1fr}.client-nav{font-size:12px;gap:15px}.client-action{width:100%}.client-wordmark{gap:12px}.client-intro p{font-size:15px}.inquiry-action-row{gap:12px}}
@@ -82,7 +83,7 @@
 <label>Target date (optional)<input name="date" type="date"></label>
 <label class="wide">Brief description<textarea name="description" required maxlength="1800" placeholder="What would you like us to complete?"></textarea></label>
 <p class="form-note wide">No payment or project files are required to inquire. Please do not include confidential drawings, model files, or sensitive information. After review, we will coordinate an appropriate file-transfer method.</p>
-<div class="inquiry-action-row wide"><button class="client-action" type="submit">Prepare inquiry email <span aria-hidden="true">↗</span></button><a class="client-text-link" href="https://arqen-workspace.atlassian.net/servicedesk/customer/portal/36">Use secure request portal instead</a></div>
+<div class="inquiry-action-row wide"><button class="client-action" id="prepare-inquiry" type="submit" disabled>Prepare inquiry email <span aria-hidden="true">↗</span></button><a class="client-text-link" href="https://arqen-workspace.atlassian.net/servicedesk/customer/portal/36">Use secure request portal instead</a></div>
 <p class="form-note wide">This opens your email application with the completed inquiry. Review the message and select Send to submit it to ARQWELL.</p>
 <p class="wide" id="inquiry-feedback" role="status" aria-live="polite"></p>
 <button class="wide client-action" id="copy-inquiry" type="button" hidden>Copy inquiry text</button>
@@ -110,6 +111,7 @@
 <script>
 (() => {
  const form=document.getElementById('inquiry-form'),feedback=document.getElementById('inquiry-feedback'),copy=document.getElementById('copy-inquiry');
+ document.getElementById('prepare-inquiry').disabled=false;
  let draft='';
  function compose(){
   const f=new FormData(form);const value=n=>String(f.get(n)||'').trim();
